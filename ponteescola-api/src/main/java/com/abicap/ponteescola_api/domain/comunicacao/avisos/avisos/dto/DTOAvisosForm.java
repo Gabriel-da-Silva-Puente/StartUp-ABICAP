@@ -1,6 +1,7 @@
 package com.abicap.ponteescola_api.domain.comunicacao.avisos.avisos.dto;
 
 
+import com.abicap.ponteescola_api.domain.comunicacao.avisos.avisos.model.AvisoTipo;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
@@ -12,13 +13,13 @@ public record DTOAvisosForm(
         @Size(min = 3, max = 100)
         String titulo,
         @NotNull(message = "Campo Obrigatório")
-        String tipo,
+        AvisoTipo tipo,
         @NotBlank(message = "Campo Obrigatório")
         @Size(min = 3, max = 2000)
         String descricao,
         @NotNull(message = "Campo Obrigatório")
         LocalDate dataEvento,
-        @NotBlank(message = "Campo Obrigatório")
+        @NotNull(message = "Campo Obrigatório")
         Long turmaId
 ) {
 }

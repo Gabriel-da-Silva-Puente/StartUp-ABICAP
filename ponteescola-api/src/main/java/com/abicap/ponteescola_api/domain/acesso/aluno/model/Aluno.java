@@ -3,7 +3,6 @@ package com.abicap.ponteescola_api.domain.acesso.aluno.model;
 import com.abicap.ponteescola_api.domain.acesso.responsavel.model.Responsavel;
 import com.abicap.ponteescola_api.domain.turma.turma.model.Turma;
 
-import com.abicap.ponteescola_api.domain.acesso.Responsavel;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
